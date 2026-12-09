@@ -53,4 +53,10 @@ export default defineNuxtConfig({
       '/'
     ]
   }
+
+  nitro: {
+    prerender: {
+      ignore: ['/products/suspensions']
+    }
+  }
 })
