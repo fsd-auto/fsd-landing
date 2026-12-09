@@ -36,23 +36,23 @@ export const collections = {
         items: z.array(z.string())
       }),
       products: z.object({
-      headline: z.string().optional(),
-      title: z.string().nonempty(),
-      description: z.string().optional(),
-      items: z.array(
-        z.object({
-          title: z.string().nonempty(),
-          description: z.string().nonempty(),
-          image: z.object({
-            src: z.string().nonempty(),
-            alt: z.string().nonempty(),
-            width: z.number().optional(),
-            height: z.number().optional()
-          }),
-          to: z.string().optional()
-        })
-      )
-    }),
+        headline: z.string().optional(),
+        title: z.string().nonempty(),
+        description: z.string().optional(),
+        items: z.array(
+          z.object({
+            title: z.string().nonempty(),
+            description: z.string().nonempty(),
+            image: z.object({
+              src: z.string().nonempty(),
+              alt: z.string().nonempty(),
+              width: z.number().optional(),
+              height: z.number().optional()
+            }),
+            to: z.string().optional()
+          })
+        )
+      }),
       contact_us: z.object({
         headline: z.string().optional(),
         title: z.string().nonempty(),

@@ -39,6 +39,12 @@ export default defineNuxtConfig({
 
   compatibilityDate: '2026-06-30',
 
+  nitro: {
+    prerender: {
+      ignore: ['/products/suspensions']
+    }
+  },
+
   eslint: {
     config: {
       stylistic: {
@@ -52,11 +58,5 @@ export default defineNuxtConfig({
     routes: [
       '/'
     ]
-  },
-
-  nitro: {
-    prerender: {
-      ignore: ['/products/suspensions']
-    }
   }
 })

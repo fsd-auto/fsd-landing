@@ -73,22 +73,6 @@ const variants: Record<string, VariantType | ((custom: unknown) => VariantType)>
       variant="link"
     />
 
-    <!---<template #right>
-      <UButton
-        label="Sign in"
-        color="neutral"
-        variant="ghost"
-        class="hidden lg:flex"
-      />
-      <UButton
-        label="Get started"
-        color="neutral"
-        class="hidden lg:flex"
-        to="https://ui.nuxt.com"
-        target="_blank"
-      />
-    </template>-->
-
     <template #toggle="{ open, toggle, ui }">
       <UButton
         size="sm"
@@ -152,21 +136,6 @@ const variants: Record<string, VariantType | ((custom: unknown) => VariantType)>
         :items="items"
         orientation="vertical"
       />
-
-      <!---<div class="mt-4 flex flex-col gap-2">
-        <UButton
-          label="Sign in"
-          color="neutral"
-          variant="soft"
-          block
-        />
-        <UButton
-          label="Get started"
-          block
-          to="https://ui.nuxt.com"
-          target="_blank"
-        />
-      </div>-->
     </template>
   </UHeader>
 </template>

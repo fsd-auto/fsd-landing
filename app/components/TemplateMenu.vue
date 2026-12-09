@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import type { DropdownMenuItem } from '@nuxt/ui'
 
-const items: DropdownMenuItem[] = [{
+const _items: DropdownMenuItem[] = [{
   label: 'Starter',
   to: 'https://starter-template.nuxt.dev/'
 }, {
@@ -36,26 +36,3 @@ const items: DropdownMenuItem[] = [{
   to: 'https://calendar-template.nuxt.dev/'
 }]
 </script>
-
-<template>
-  <!---<UDropdownMenu
-    v-slot="{ open }"
-    :modal="false"
-    :items="items"
-    :content="{ align: 'start' }"
-    :ui="{ content: 'min-w-fit' }"
-    size="xs"
-  >
-    <UButton
-      label="Landing"
-      variant="subtle"
-      trailing-icon="i-lucide-chevron-down"
-      size="xs"
-      class="-mb-[6px] truncate rounded-full font-semibold"
-      :class="[open && 'bg-primary/15']"
-      :ui="{
-        trailingIcon: ['transition-transform duration-200', open ? 'rotate-180' : undefined].filter(Boolean).join(' ')
-      }"
-    />
-  </UDropdownMenu>-->
-</template>

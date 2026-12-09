@@ -52,8 +52,6 @@ function staggerMotion(index: number = 0) {
     transition: { duration: 0.6, delay: index * 0.08 }
   }
 }
-
-const { copy, copied } = useClipboard()
 </script>
 
 <template>
@@ -140,13 +138,13 @@ const { copy, copied } = useClipboard()
         </Motion>
       </template>
 
-      <!---<Motion
+      <!--- <Motion
         as-child
         v-bind="enterMotion(0.85)"
         class="max-w-2xl mx-auto w-full"
       >
         <HeroTerminal :lines="page.terminal.lines" />
-      </Motion>-->
+      </Motion> -->
 
       <Motion
         class="max-w-lg mx-auto w-full"
@@ -309,7 +307,7 @@ const { copy, copied } = useClipboard()
     </UPageSection>
 
     <!-- CTA -->
-    <!---<UPageCTA
+    <!--- <UPageCTA
       variant="naked"
       :ui="{
         root: 'py-24 sm:py-32',
@@ -366,6 +364,6 @@ const { copy, copied } = useClipboard()
           />
         </Motion>
       </template>
-    </UPageCTA>-->
+    </UPageCTA> -->
   </div>
 </template>
