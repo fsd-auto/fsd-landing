@@ -77,19 +77,16 @@ products:
       image:
         src: fsd0.png
         alt: Heavy-duty air ride suspension assembly
-      to: /products/suspensions
     - title: American Overslung Mechanical Suspensions
       #description: Variable-load air spring assemblies engineered for smoother damping, reduced chassis stress, and longer tire life.
       image:
         src: fsd1.png
         alt: Heavy-duty air ride suspension assembly
-      to: /products/suspensions
     - title: Air Suspensions
       #description: Variable-load air spring assemblies engineered for smoother damping, reduced chassis stress, and longer tire life.
       image:
         src: fsd2.png
         alt: Heavy-duty air ride suspension assembly
-      to: /products/suspensions
 contact_us:
   #headline: By the numbers
   title: "Ready to inquire?"
